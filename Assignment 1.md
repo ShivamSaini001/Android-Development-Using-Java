@@ -121,7 +121,7 @@ Developers can use technologies such as:
 
 Android architecture is a **layered software architecture**. Each layer performs a specific job and works with the layers above and below it.
 
-<img src = "./assets/Android Architecture.png" alt = "Android Architecture">
+<img src = "./assets/Android-Architecture.png" alt = "Android Architecture">
 
 
 ### Layers of Android architecture
